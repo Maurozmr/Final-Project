@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!-- Name: Mauricio Zamora -->
+<!-- Page: Membership -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>The Coliseum Gym | Membership</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/styles.css">
+	<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">	
+	<link rel="icon" type="image/png" href="favicon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="favicon.png">
+	<link rel="apple-touch-icon" href="favicon.png">
+</head>
+
+<body>
+
+<div id="container">
+
+    <!-- HEADER -->
+    <header>
+        <a href="index.html">
+            <img src="images/coliseum-logo2.jpg" alt="Coliseum Gym Logo" class="logo">
+        </a>
+    </header>
+
+    <!-- NAV -->
+    <nav>
+        <ul>
+            <li><a href="index.html">About Us</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="events.html">Events</a></li>
+        </ul>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <h1>Membership</h1>
+        <p>Your transformation starts the moment you step into the arena.</p>
+    </section>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- FORM -->
+        <section id="reservation-form">
+
+            <h2>Become A Member</h2>
+
+            <section class="membership-form">
+
+    <h1>Membership Registration</h1>
+
+    <form id="membershipForm">
+
+        <!-- Membership Type -->
+        <label for="membershipType">Membership Type:</label>
+
+        <select id="membershipType" name="membershipType" required>
+            <option value="">Select Membership</option>
+            <option value="basic">Basic Membership</option>
+            <option value="premium">Premium Membership</option>
+            <option value="personal">Personal Training</option>
+        </select>
+
+        <!-- Common User Information -->
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" name="fullName" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="13" required>
+
+        <label for="goals">Fitness Goals:</label>
+        <textarea id="goals" name="goals" rows="4" required></textarea>
+
+        <!-- Dynamic Membership Fields -->
+        <div id="extraFields"></div>
+
+        <!-- Validation Message Area -->
+        <p id="formMessage"></p>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit Registration</button>
+
+    </form>
+	<!-- BASIC MEMBERSHIP FIELDS -->
+<div id="basicFields" class="membership-section">
+
+    <h2>Basic Membership Information</h2>
+
+    <label for="membershipLength">
+        Membership Length:
+    </label>
+
+    <select id="membershipLength" name="membershipLength">
+        <option value="">Select Length</option>
+        <option value="monthly">Monthly</option>
+        <option value="6months">6 Months</option>
+        <option value="1year">1 Year</option>
+    </select>
+
+    <label for="experience">
+        Workout Experience:
+    </label>
+
+    <input type="text"
+           id="experience"
+           name="experience"
+           placeholder="Beginner, Intermediate, Advanced">
+
+    <label for="workoutTime">
+        Preferred Workout Time:
+    </label>
+
+    <input type="text"
+           id="workoutTime"
+           name="workoutTime"
+           placeholder="Morning, Afternoon, Evening">
+
+</div>
+
+
+<!-- PREMIUM MEMBERSHIP FIELDS -->
+<div id="premiumFields" class="membership-section">
+
+    <h2>Premium Membership Information</h2>
+
+    <label for="recoveryAccess">
+        Recovery Area Access:
+    </label>
+
+    <select id="recoveryAccess" name="recoveryAccess">
+        <option value="">Select Option</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select>
+
+    <label for="classInterest">
+        Group Fitness Class Interest:
+    </label>
+
+    <select id="classInterest" name="classInterest">
+        <option value="">Select Option</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select>
+
+    <label for="preferredSchedule">
+        Preferred Schedule:
+    </label>
+
+    <input type="text"
+           id="preferredSchedule"
+           name="preferredSchedule"
+           placeholder="Weekdays, Weekends, Evenings">
+
+</div>
+
+
+<!-- PERSONAL TRAINING FIELDS -->
+<div id="personalTrainingFields" class="membership-section">
+
+    <h2>Personal Training Information</h2>
+
+    <label for="trainerPreference">
+        Trainer Preference:
+    </label>
+
+    <input type="text"
+           id="trainerPreference"
+           name="trainerPreference"
+           placeholder="Strength, Weight Loss, Athlete Training">
+
+    <label for="trainingFrequency">
+        Training Frequency:
+    </label>
+
+    <select id="trainingFrequency" name="trainingFrequency">
+        <option value="">Select Frequency</option>
+        <option value="1">1 Session Per Week</option>
+        <option value="2">2 Sessions Per Week</option>
+        <option value="3">3+ Sessions Per Week</option>
+    </select>
+
+    <label for="primaryGoal">
+        Primary Fitness Goal:
+    </label>
+
+    <input type="text"
+           id="primaryGoal"
+           name="primaryGoal"
+           placeholder="Weight Loss, Muscle Gain, Strength">
+
+</div>
+
+</section>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+		<footer>
+            <p>&copy; 2026 The Coliseum Gym. All Rights Reserved.</p>
+            <p>Email: <a href="mailto:info@coliseumgym.com">info@coliseumgym.com</a></p>
+            <p>Phone: <a href="tel:17185551234">(718) 555-1234</a></p>
+            <p>Jackson Heights, Queens, NY</p>
+        </footer>
+
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

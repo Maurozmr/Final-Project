@@ -1,0 +1,657 @@
+/* =========================
+   RESET / GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    color: #f4f4f4;
+    font-family: 'Roboto Slab', serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+#container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: #000;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    border-bottom: 2px solid #d4af37;
+}
+
+.logo {
+    width: 210px;
+    margin: 0 auto;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    background: #111;
+    border-bottom: 1px solid red;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: block;
+    padding: 1rem 1.5rem;
+    color: #d4af37;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background: #d4af37;
+    color: #000;
+}
+
+/* =========================
+   HERO
+========================= */
+
+#hero {
+    position: relative;
+    max-height: 520px;
+    overflow: hidden;
+}
+
+#hero img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(70%);
+}
+
+/* =========================
+   MAIN
+========================= */
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+	background-color: white;
+    color: black;
+}
+
+h1,
+h2,
+h3,
+nav a,
+#calendar_table caption {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 1px;
+}
+
+h1,
+h2 {
+    color: #d4af37;
+}
+
+/* =========================
+   INTRO
+========================= */
+
+.intro {
+    text-align: center;
+    max-width: 950px;
+    margin: 0 auto 4rem;
+}
+
+.intro h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.intro p {
+    font-size: 1.1rem;
+    margin-bottom: 1.2rem;
+    color: black;
+}
+
+/* =========================
+   PROGRAMS GRID
+========================= */
+
+.Programs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+    width: 340px;
+
+    background: linear-gradient(180deg, #1a1a1a, #101010);
+    border: 1px solid rgba(212, 175, 55, 0.6);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.55);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(212, 175, 55, 0.18);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.card h2 {
+    font-size: 1.7rem;
+    text-align: center;
+    padding: 1.3rem 1rem 0.5rem;
+}
+
+.card p {
+    padding: 0 1.5rem;
+    color: #ddd;
+    text-align: center;
+}
+
+.card ul {
+    padding: 1.2rem 2rem 2rem;
+	color: white;
+}
+
+.card li {
+    margin-bottom: 0.5rem;
+	color: white;
+}
+
+/* =========================
+   WHY CHOOSE US
+========================= */
+
+#reasons {
+    margin-top: 4rem;
+    text-align: center;
+}
+
+#reasons h1,
+#hours h1 {
+    font-size: 2.4rem;
+    margin-bottom: 2rem;
+}
+
+.reasons-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+}
+
+.reasons-list li {
+	width: 30%;
+	min-width: 250px;
+    max-width: 350px;
+    background: #151515;
+    border: 1px solid rgba(212, 175, 55, 0.6);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+.reasons-list img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.reasons-list span {
+    display: block;
+    padding: 1rem;
+    color: #d4af37;
+    font-weight: bold;
+}
+
+/* =========================
+   VIDEO
+========================= */
+
+.gym-video-section {
+    padding: 4rem 2rem;
+    background: white;
+}
+
+.video-title {
+    text-align: center;
+    color: #d4af37;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.shorts-container {
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+}
+
+.shorts-container iframe {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    border: 2px solid #8B0000;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* =========================
+   HOURS TABLE
+========================= */
+
+#hours {
+    margin-top: 4rem;
+    text-align: center;
+}
+
+.hours-table {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.hours-table th {
+    background: #d4af37;
+    color: #000;
+    padding: 1rem;
+}
+
+.hours-table td {
+    border: 1px solid red;
+    padding: 1rem;
+    background: #151515;
+	color: white;
+}
+
+/* =========================
+   Map
+========================= */
+
+.map-container {
+    width: 100%;
+    margin-top: 2rem;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 2px solid #8B0000;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+}
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.page-header {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: linear-gradient(180deg, #111, #080808);
+    border-bottom: 1px solid #d4af37;
+}
+
+.page-header h1 {
+    font-size: 3rem;
+}
+
+.page-header p {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    color: #ddd;
+}
+
+/* =========================
+   MEMBERSHIP FORM
+========================= */
+
+#reservation-form {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+#reservation-form > h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.membership-form {
+    background: linear-gradient(180deg, #1a1a1a, #101010);
+    padding: 2.5rem;
+    border-radius: 18px;
+    border: 1px solid rgba(212, 175, 55, 0.7);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+}
+
+.membership-form h1,
+.membership-form h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.membership-form label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.4rem;
+    font-weight: bold;
+    color: #f0f0f0;
+}
+
+.membership-form input,
+.membership-form select,
+.membership-form textarea {
+    width: 100%;
+    padding: 0.9rem;
+    border-radius: 8px;
+    border: 1px solid #555;
+    background: #080808;
+    color: white;
+    font-family: 'Roboto Slab', serif;
+}
+
+.membership-form input:focus,
+.membership-form select:focus,
+.membership-form textarea:focus {
+    outline: none;
+    border-color: #d4af37;
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.35);
+}
+
+.membership-form button {
+    margin-top: 2rem;
+    width: 100%;
+    padding: 1rem;
+    background: #d4af37;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.membership-form button:hover {
+    background: #f1cf5c;
+}
+
+.membership-section {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(212, 175, 55, 0.6);
+}
+
+#formMessage {
+    margin-top: 1rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* =========================
+   COUNTDOWN
+========================= */
+
+#countdownSection {
+    text-align: center;
+    padding: 4rem 1rem 2rem;
+}
+
+#countdownSection h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+#dateNow {
+    font-size: 1.1rem;
+    color: red;
+    margin-bottom: 2rem;
+}
+
+#countdown {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.timeBox {
+    background: linear-gradient(180deg, #1a1a1a, #101010);
+    border: 1px solid rgba(212, 175, 55, 0.7);
+    border-radius: 16px;
+    width: 140px;
+    padding: 1.8rem 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+}
+
+.timeBox span {
+    display: block;
+    font-family: 'Cinzel', serif;
+    font-size: 2.7rem;
+    color: #d4af37;
+    font-weight: 700;
+}
+
+.timeBox p {
+    margin-top: 0.5rem;
+    color: #ddd;
+}
+
+/* =========================
+   CALENDAR
+========================= */
+
+#calendarSection {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+#calendarSection h2 {
+    font-size: 2.4rem;
+}
+
+#calendar_table {
+    width: 100%;
+    margin-top: 2rem;
+    border-collapse: collapse;
+    background: #111;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55);
+}
+
+#calendar_table caption {
+    color: #d4af37;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.calendar_weekdays {
+    background: #d4af37;
+    color: red;
+    padding: 1rem;
+    font-family: 'Cinzel', serif;
+}
+
+.calendar_dates {
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    height: 115px;
+    vertical-align: top;
+    padding: 0.7rem;
+    background: #161616;
+    text-align: left;
+	color: white;
+}
+
+#calendar_today {
+    background: #2a2a2a;
+    border: 2px solid #d4af37;
+}
+
+.event {
+    display: block;
+    margin-top: 0.5rem;
+    color: #d4af37;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #000;
+    border-top: 2px solid #d4af37;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+    color: #ddd;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+footer a {
+    color: #d4af37;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+    nav li {
+        display: block;
+        border-top: 1px solid rgba(212, 175, 55, 0.3);
+    }
+
+    .intro h1,
+    .page-header h1 {
+        font-size: 2.3rem;
+    }
+
+    #hero img {
+        height: 320px;
+    }
+
+    .membership-form {
+        padding: 1.5rem;
+    }
+
+    .calendar_dates {
+        height: 90px;
+        font-size: 0.85rem;
+    }
+
+    .event {
+        font-size: 0.7rem;
+    }
+}
+
+/* Mobile calendar */
+@media screen and (max-width: 600px) {
+    #calendar {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    #calendar_table {
+        width: 100%;
+        min-width: 600px;
+        border-collapse: collapse;
+    }
+
+    #calendar_table caption {
+        font-size: 1.5rem;
+        padding: 10px;
+    }
+
+    .calendar_weekdays {
+        font-size: 0.8rem;
+        padding: 8px 4px;
+    }
+
+    .calendar_dates {
+        height: 80px;
+        font-size: 0.85rem;
+        padding: 6px;
+        vertical-align: top;
+    }
+
+    .event {
+        display: block;
+        font-size: 0.7rem;
+        line-height: 1.2;
+        margin-top: 4px;
+    }
+}
